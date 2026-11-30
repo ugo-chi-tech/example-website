@@ -1,0 +1,17 @@
+body{
+    margin: 0;
+}
+
+.main{
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    background-color: black;
+}
+
+.content{
+    max-width: 350px;
+    padding: 24px;
+    text-align: center;
+    border-radius: 8px;
+}
